@@ -1,21 +1,19 @@
 <!--
   GitHub profile README for https://github.com/leosanner
   Lives at the root of a public repository named exactly leosanner.
-  Keep assets/header.svg next to this file.
-  Sylon has no public repository yet: replace that card when you have a sentence and a link.
-  After you unwrap 2026 at https://git-wrapped.com/, swap the banner for the personal share embed from the end of the story.
+  Sylon's repository is not public yet: add a repository link to its card when it is.
 -->
 
 <div align="center">
 
-<img src="assets/header.svg" alt="Leonardo Sanner, São Paulo. Tools that shorten a search." width="100%">
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=leosanner&theme=0)](https://git-wrapped.com/profiles/leosanner)
 
 <br>
 
 [![PeerMatch](https://img.shields.io/badge/PeerMatch-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PeerMatch-v1)
 [![Live demo](https://img.shields.io/badge/Live%20demo-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://demo.peermatch.com.br)
 [![Paper](https://img.shields.io/badge/JSSE%202026-F59E0B?style=for-the-badge&logo=academia&logoColor=white)](https://periodicos.unifesp.br/jsse/article/view/22662/version/18834)
-[![GitHub Wrapped](https://img.shields.io/badge/GitHub%20Wrapped%202026-111827?style=for-the-badge&logo=github&logoColor=white)](https://git-wrapped.com/)
+[![GitHub Wrapped](https://img.shields.io/badge/GitHub%20Wrapped%202026-111827?style=for-the-badge&logo=github&logoColor=white)](https://git-wrapped.com/profiles/leosanner)
 
 </div>
 
@@ -112,50 +110,20 @@ A chatbot for deciding which movie to watch. You talk, set filters, and get one 
 </td>
 <td width="50%" valign="top">
 
-### Sylon
+### [Sylon](https://sylon.com.br)
 
-Private for now. The description, the stack and the link belong on this card once the repository is public.
+Financials, news and filings in one platform. Instead of jumping between a company's statements, its regulatory filings and the news about it, you get them side by side in one place.
+
+Sylon will be open source. The code goes public here once it's ready; until then, [sylon.com.br](https://sylon.com.br) is the place to follow it.
 
 <br>
 
-<img alt="Private" src="https://img.shields.io/badge/private-6D28D9?style=flat-square">
+<a href="https://sylon.com.br"><img alt="sylon.com.br" src="https://img.shields.io/badge/sylon.com.br-6D28D9?style=flat-square&logo=googlechrome&logoColor=white"></a>
+<img alt="Open source soon" src="https://img.shields.io/badge/open%20source-soon-0891B2?style=flat-square">
 
 </td>
 </tr>
 </table>
-
-### Also public
-
-These sit beside the four above. The first two are the public face of an environmental impact assessment study: a front door, and a way to question the papers.
-
-| | |
-| --- | --- |
-| [grafos-artigos-ptbr](https://github.com/leosanner/grafos-artigos-ptbr) | **Expositiva.** One page for the study: an interactive graph of areas, terms and articles, and links out to the published apps. Next.js, Cytoscape, React Flow. [Live](https://grafo-p2.vercel.app). |
-| [rag-artigos-aia-ptbr](https://github.com/leosanner/rag-artigos-aia-ptbr) | **AIA Insight.** Questions over a corpus of papers on machine learning and remote sensing in environmental impact assessment. Each answer carries sources, the retrieved passages and a trace. [Live](https://rag-artigos-aia-petrobras.vercel.app). |
-| [firecrawl-scrape-sucupira](https://github.com/leosanner/firecrawl-scrape-sucupira) | An LLM scraper pointed at the Sucupira database. |
-
-## Year in code
-
-<div align="center">
-
-<a href="https://git-wrapped.com/">
-<img src="https://git-wrapped.com/og/git-wrapped-2026.png" alt="GitHub Wrapped 2026. Your year in code, as a story." width="720">
-</a>
-
-[git-wrapped.com](https://git-wrapped.com/) plays the year as a short story: commits, the longest streak, the busiest month and weekday, stars, languages. Type `leosanner` and it builds the card. The picture above is the 2026 cover. A personal card replaces it once the story has been unwrapped.
-
-<br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=leosanner&theme=tokyonight" alt="GitHub contribution graph for leosanner" width="100%">
-
-<br>
-
-<img src="https://streak-stats.demolab.com/?user=leosanner&theme=tokyonight&hide_border=true" alt="Contribution streak for leosanner">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=leosanner&theme=tokyonight" alt="Repositories by language: TypeScript, Python, Java, Shell and Go">
-
-</div>
-
-The graph counts every contribution GitHub shows on the profile, including private ones when that setting is on. The language donut counts public repositories, which is why TypeScript, Python, Java and Go lead and Shell still appears.
 
 <div align="center">
 
