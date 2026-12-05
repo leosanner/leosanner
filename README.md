@@ -19,7 +19,7 @@
 
 ## About
 
-I'm Leonardo Sanner, a developer in São Paulo. Right now I'm building [PeerMatch](https://github.com/PeerMatch-v1), a personal project of mine.
+I'm Leonardo Sanner, an AI Software Engineer in São Paulo. Right now I'm building [PeerMatch](https://github.com/PeerMatch-v1), a personal project of mine.
 
 I build tools that take a messy search and return a short answer, with the reason attached. That started as a paper this year, [A Text Mining-Based Framework for Academic Reviewer Recommendation](https://periodicos.unifesp.br/jsse/article/view/22662/version/18834), written with W. R. Pedroso Conti and A. L. Vizine Pereira and published in the *Journal of Science & Sustainable Engineering*. The paper compares articles with TF-IDF. [PeerMatch](https://github.com/PeerMatch-v1/pm-prototype-website) keeps the same job and compares what the texts mean.
 
